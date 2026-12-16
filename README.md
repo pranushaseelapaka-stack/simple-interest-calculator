@@ -13,4 +13,6 @@ Simple Interest = (Principal × Rate × Time) / 100
 
 ## Output
 - simple interest = `p * t * r / 100`
+
+- 2023 XYZ,Inc
 -
